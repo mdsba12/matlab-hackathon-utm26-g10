@@ -1,0 +1,14 @@
+Model (selected on validation PR-AUC): LogitBoost deeper trees (63 splits), 150 cycles
+Threshold (chosen on validation, max F2): 0.1279
+
+Held-out test: n = 26031, positives = 5630
+AUROC        0.8523
+PR-AUC       0.6068
+Accuracy     0.6919
+Sensitivity  0.8806
+Specificity  0.6398
+PPV          0.4029
+F2           0.7118
+Confusion matrix [TN FP; FN TP]:
+13053	7348
+672	4958
